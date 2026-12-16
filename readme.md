@@ -1,6 +1,3 @@
-#this is my second readme file
-hi hello
+# this is my second readme file
 <br>
-how are you
-<br>
-i am good
+# bolding 
